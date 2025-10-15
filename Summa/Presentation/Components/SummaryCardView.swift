@@ -8,12 +8,14 @@
 import SwiftUI
 
 struct SummaryCardView: View {
+    var title: String = "Income"
+    var amount: Double = 5000
     var body: some View {
         HStack(alignment: .center){
             VStack(alignment: .leading){
-                Text("Income")
+                Text("\(title)")
                     .foregroundColor(.gray)
-                Text("$5,000")
+                Text("\(CurrencyFormatter.string(from: amount))")
                     .font(.title)
                     .bold()
             }

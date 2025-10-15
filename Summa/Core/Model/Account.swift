@@ -33,19 +33,3 @@ class Account {
         updatedAt = Date()
     }
 }
-
-
-enum Currency : String, Codable, CaseIterable {
-    case USD
-    case EUR
-    case IDR
-}
-
-enum AccountType : String, Codable, CaseIterable {
-    case cash
-    case bank
-    case creditCard = "credit_card"
-    case investment
-    case loan
-    case other
-}

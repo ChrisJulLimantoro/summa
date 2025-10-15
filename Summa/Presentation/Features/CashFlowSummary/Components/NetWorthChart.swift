@@ -27,7 +27,7 @@ fileprivate struct ChartTooltip: View {
 
 // MARK: - Chart View
 struct NetWorthChartView: View {
-    @ObservedObject var viewModel: HomeViewModel
+    @ObservedObject var viewModel: CashFlowViewModel
 
     // Interaction state
     @State private var selectedPoint: ChartPoint? = nil
@@ -134,7 +134,7 @@ struct NetWorthChartView: View {
 }
 
 #Preview {
-    let vm = HomeViewModel()
+    let vm = CashFlowViewModel()
     vm.data = [
         ChartPoint(date: Date().addingTimeInterval(-86400*6), income: 120, expense: 30),
         ChartPoint(date: Date().addingTimeInterval(-86400*5), income: 150, expense: 80),

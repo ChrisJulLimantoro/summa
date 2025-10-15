@@ -12,7 +12,7 @@ import SwiftData
 struct SummaApp: App {
     var body: some Scene {
         WindowGroup {
-            HomeView() // or your root view
+            MainView() // or your root view
         }
         .modelContainer(DataController.shared.container)
     }
